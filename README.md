@@ -194,4 +194,4 @@ The CPU benchmark uses an independent sum-of-squares workload. Its expected answ
 - Compare different task chunk sizes and scheduling strategies.
 
 ## Author 
-- Roshaan Ahmed Khan | Department Of Artificial Intelligencw
+- Roshaan Ahmed Khan | Department Of Artificial Intelligence
