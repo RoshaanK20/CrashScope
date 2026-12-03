@@ -175,18 +175,8 @@ The functional demo uses a deliberately imperfect calculator. Some normal cases 
 
 The CPU benchmark uses an independent sum-of-squares workload. Its expected answer is calculated with a mathematical formula, so the framework can verify that sequential and parallel executions return the same correct result.
 
-## 10. Team responsibilities
 
-| Member | Responsibility |
-|---|---|
-| Member 1 | Test-case generation and target programs |
-| Member 2 | Sequential/parallel runner and multiprocessing |
-| Member 3 | Failure analysis, fingerprinting and report exports |
-| Member 4 | Dashboard, experiments, graphs and performance analysis |
-
-All members should understand the architecture and be able to explain the PDC concepts.
-
-## 11. Limitations
+## 10. Limitations
 
 - Only registered Python functions can be executed.
 - The current sample target is intentionally small and is not a universal test generator.
@@ -194,7 +184,7 @@ All members should understand the architecture and be able to explain the PDC co
 - The framework detects deviations from expected outputs; it cannot automatically decide whether every expected output is logically correct.
 - It is not a security sandbox.
 
-## 12. Suggested future extensions
+## 11. Suggested future extensions
 
 - Add more registered target programs.
 - Add test-case import from CSV or JSON.
