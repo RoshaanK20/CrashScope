@@ -6,3 +6,5 @@ __pycache__/
 reports/*
 !reports/.gitkeep
 .streamlit/
+!.streamlit/
+!.streamlit/config.toml
