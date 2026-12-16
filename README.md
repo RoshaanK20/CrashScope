@@ -13,6 +13,7 @@ The project includes:
 - CSV and JSON report export.
 - A Streamlit dashboard.
 - Unit tests for the framework.
+- Live Demo: https://roshaankhan-crashscope.streamlit.app
 
 > **Scope and safety:** This academic prototype executes only Python functions registered in `crashscope/targets.py`. It is not a secure sandbox and must not be used to run unknown or untrusted programs.
 
